@@ -9,8 +9,10 @@ import {
  */
 const renderOptions = {
     // Set elements to not be draggable
-    elementsDraggable:false,
+
     edges:{
+        // Keep tap-to-edit of connector paths disabled.
+        editable:false,
         // Specify we want to use the top and bottom faces of each person card to attach edges
         anchor:AnchorLocations.ContinuousTopBottom,
         // Specify an arrow at the target of each edge
@@ -37,6 +39,6 @@ const renderOptions = {
             padding:{x:100, y:100}
         }
     }
-}
+, vertices: { draggable: false }}
 
 export default renderOptions

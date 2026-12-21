@@ -1,19 +1,9 @@
-# Orgchart - VisuallyJs React
+# Organisation chart in Svelte
 
-An organization chart, or orgchart, is a diagram that shows the structure of an organization and the relationships and relative ranks of its parts and positions/jobs. It provides a clear visual representation of a company's hierarchy, helping employees understand reporting lines and organizational roles.
+Explore people and reporting lines.
 
-This is an org chart you can use as a base to build your own org charts. It contains examples of how to:
+Run `npm install` and `npm run dev` in this directory. Open the address printed by Vite. Run `npm run build` for a production build and `npm run preview` to serve it locally.
 
-- configure a zoomable and pannable canvas
-- render nodes
-- configure the appearance and event bindings for edges
-- add a miniview component
-- add a controls component, providing a zoom to extents button
-- add an inspector
-- zoom in on a specific vertex in the dataset
+Select a person to centre and zoom the chart on their position.
 
-https://visuallyjs.com/demonstrations/orgchart
-
-## Screenshot
-
-![Orgchart Screenshot](https://static.visuallyjs.com/img/app-card/orgchart-2400.png)
+See the [implementation guide](ABOUT.md) for the data model, source files and extension points.
