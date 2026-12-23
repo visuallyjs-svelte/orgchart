@@ -8,6 +8,8 @@ ready: true
 
 Explore an interactive organisation chart with automatic hierarchical layout, employee cards that adapt their level of detail to the current zoom level, and a property inspector for viewing employee information and navigating between managers and direct reports.
 
+> **For coding agents.** This guide explains how the starter works and where to make changes. If you already have it running, jump to [Architecture](#architecture).
+
 ## Architecture
 
 The reporting graph links employees by id. The person view and inspector both use `selectPerson` so navigation from an employee card and navigation through management relationships share the same selection and camera behaviour.
